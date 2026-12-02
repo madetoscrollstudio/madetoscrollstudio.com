@@ -5,7 +5,7 @@ Public brochure website for [Made to Scroll Studio](https://madetoscrollstudio.c
 ## Contents
 
 - Responsive one-page service website
-- Studio sample portfolio with fictional concepts labelled clearly
+- Image-led studio portfolio with three fictional, AI-assisted concepts labelled clearly
 - Privacy notice
 - Custom 404 page
 - Sitemap and robots directives
@@ -24,4 +24,4 @@ Open `http://127.0.0.1:4177/`.
 
 ## Publishing safeguards
 
-Do not add customer claims, testimonials, prices, analytics, advertising pixels, forms or additional contact information without approval. Harbour & Bloom Café is a fictional concept; other displayed pieces are studio demonstrations rather than paid customer work.
+Do not add customer claims, testimonials, prices, analytics, advertising pixels, forms or additional contact information without approval. Harbour & Bloom, Coastline Connect and Paper & Parcel are fictional, AI-assisted studio demonstrations rather than paid customer work. The `premium-redesign-preview` branch is a private review build until Andrew separately approves public deployment.
